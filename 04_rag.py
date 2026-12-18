@@ -18,7 +18,7 @@ def construire_prompt(question, passages):
     return f"Extraits :\n{extraits}\n\nQuestion : {question}"
 
 
-def repondre(question, k=4):
+def repondre(question, k=8):
     """Renvoie (réponse, passages utilisés)."""
     passages = chercher(question, k=k)
     prompt = construire_prompt(question, passages)
