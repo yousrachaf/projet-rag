@@ -89,7 +89,7 @@ def _appeler_une_fois(prompt, systeme, max_tokens):
     )
 
 
-def demander_au_llm(prompt, systeme="Tu es un assistant utile. Réponds en français.", max_tokens=800):
+def demander_au_llm(prompt, systeme="Tu es un assistant utile. Réponds en français.", max_tokens=2000):
     """Envoie un prompt au LLM choisi dans .env et renvoie le texte de la réponse."""
     for essai in range(1, NB_ESSAIS + 1):
         try:
