@@ -1,0 +1,35 @@
+[
+  {
+    "question": "Comment créer un environnement virtuel Python ?",
+    "source_attendue": "tutorial/venv.html",
+    "reponse_attendue": "Avec la commande python -m venv suivie du nom du dossier de l'environnement."
+  },
+  {
+    "question": "Comment lire et écrire un fichier en Python ?",
+    "source_attendue": "tutorial/inputoutput.html",
+    "reponse_attendue": "Avec open(), de préférence dans un bloc with, en précisant le mode ('r', 'w'...)."
+  },
+  {
+    "question": "Qu'est-ce qu'une compréhension de liste ?",
+    "source_attendue": "tutorial/datastructures.html",
+    "reponse_attendue": "Une syntaxe concise pour construire une liste à partir d'une boucle, entre crochets."
+  },
+  {
+    "question": "Comment gérer une erreur avec try et except ?",
+    "source_attendue": "tutorial/errors.html",
+    "reponse_attendue": "On met le code risqué dans try, et le traitement de l'erreur dans except."
+  },
+  {
+    "question": "Comment définir une fonction ?",
+    "source_attendue": "tutorial/controlflow.html",
+    "reponse_attendue": "Avec le mot-clé def, un nom, des paramètres et un corps indenté."
+  },
+  {
+    "question": "Quelle est la capitale de l'Australie ?",
+    "sans_reponse": true
+  },
+  {
+    "question": "Comment entraîner un réseau de neurones avec PyTorch ?",
+    "sans_reponse": true
+  }
+]

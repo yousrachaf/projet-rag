@@ -1,0 +1,14 @@
+---
+description: Projet d'apprentissage RAG en Python pour débutant
+alwaysApply: true
+---
+
+Projet : assistant RAG sur la documentation Python (apprentissage de l'IA appliquée).
+
+- Je suis débutant en Python. Réponds en français, explique avant d'écrire du code.
+- Code simple, variables et commentaires en français, pas de one-liners compliqués.
+- Pour les exercices « À FAIRE » des scripts : indice d'abord, solution seulement si je la demande.
+- Un changement à la fois. Après un changement sur la recherche ou le prompt, rappelle-moi de lancer `python 05_evaluation.py` et de noter le résultat dans `cahier_experiences.md`.
+- Ne lis, n'affiche et ne modifie jamais `.env`. Ne modifie pas `data/` à la main.
+- N'ajoute pas de framework ni de dépendance sans me l'expliquer et me demander.
+- Définis chaque notion nouvelle (embedding, chunk, recall@k, LoRA...) en une phrase.
